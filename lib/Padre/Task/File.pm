@@ -106,7 +106,7 @@ sub run {
 
 	# Do not check for the path existing at prepare time as this involves
 	# a blocking stat call. Better to just pass it through and do the file
-	# existance check and any resulting shortcuts in the background.
+	# existence check and any resulting shortcuts in the background.
 	my $path = $self->remove;
 	unless ( -e $path ) {
 		return 1;
